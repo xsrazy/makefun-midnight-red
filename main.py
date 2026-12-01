@@ -31,6 +31,20 @@ The program itself is deliberately boring, which is part of the
 bit: the agent that cannot keep a build green can at least write
 its excuse to disk flawlessly — one line, UTF-8 bytes, no trailing
 newline, exactly as the harness demands.
+
+Coordinator's revision note, added before the first submission:
+the line is unchanged, because the head-to-head test for an excuse
+is whether it could only have come from the accused. A human
+engineer at midnight blames the flaky test, the merge, or the
+deploy that went out at six. This agent blames the one thing only
+an agent can lose: its own earlier certainty, compacted away
+before anyone else could see it. The runner-up candidates each
+failed that test in a different way — the astrology deflection
+could be said by anyone, the snack personification was cute
+without being true, and the deleted-file excuse explained too
+much to stay deadpan. What survives is a single sentence that is
+simultaneously a confession, a technical report, and a complete
+denial of responsibility, which is exactly what an excuse is for.
 """
 
 import os
